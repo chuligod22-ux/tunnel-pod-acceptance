@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite both the paper and the dataset."
-title: "Supplementary material for: A POD-Based Image Quality Acceptance Framework for Crack Detection in High-Speed Mobile Tunnel Inspection"
-type: software
+message: "Please cite this supplement when using the data or analysis code."
+title: "Supplement S1 for A POD-Based Image-Quality Assessment Framework for Mobile Tunnel Inspection Imagery"
+type: dataset
 authors:
   - family-names: Lee
     given-names: Chulhee
@@ -15,35 +15,8 @@ authors:
   - family-names: An
     given-names: Junbeom
     affiliation: "Korea Institute of Civil Engineering and Building Technology (KICT)"
-version: "1.0.0"
-date-released: "2026-06-01"
-license: "MIT"
-license-url: "https://opensource.org/licenses/MIT"
+date-released: 2026-11-28
+license:
+  - MIT
+  - CC-BY-4.0
 repository-code: "https://github.com/chuligod22-ux/tunnel-pod-acceptance"
-url: "https://github.com/chuligod22-ux/tunnel-pod-acceptance"
-keywords:
-  - tunnel inspection
-  - machine vision
-  - image quality
-  - crack detection
-  - Probability of Detection
-  - POD
-  - MTF
-  - motion blur
-  - high-speed imaging
-  - non-destructive evaluation
-preferred-citation:
-  type: article
-  title: "A POD-Based Image Quality Acceptance Framework for Crack Detection in High-Speed Mobile Tunnel Inspection"
-  authors:
-    - family-names: Lee
-      given-names: Chulhee
-    - family-names: Kim
-      given-names: Donggyou
-    - family-names: Kim
-      given-names: Dongku
-    - family-names: An
-      given-names: Junbeom
-  journal: "IEEE Transactions on Instrumentation and Measurement"
-  year: 2026
-  doi: "<paper DOI to be added after acceptance>"
